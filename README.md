@@ -1,33 +1,32 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&text=Hey%20I'm%20Garv!&fontSize=40)
+<a href="https://github.com/igarvsoni?tab=repositories"><img src="profile/garv.svg" width="100%" alt="Garv Soni, computer science student at IIIT Bhopal, India. Java backends and browser tools." /></a>
 
-# Hi there, I'm Garv Soni 👋
+<p align="center">
+<a href="https://github.com/igarvsoni?tab=repositories"><img src="profile/link-0.svg" width="24%" alt="Repositories" /></a>
+<a href="https://www.linkedin.com/in/igarvsoni/"><img src="profile/link-1.svg" width="24%" alt="LinkedIn" /></a>
+<a href="mailto:garvsoni.soni13071@gmail.com"><img src="profile/link-2.svg" width="24%" alt="Email" /></a>
+<a href="https://github.com/igarvsoni/portfolio"><img src="profile/link-3.svg" width="24%" alt="Portfolio code" /></a>
+</p>
 
-🎓 Computer Science student passionate about building things that matter  
-🌍 Based in India  
-💡 Currently exploring **Data Structures & Algorithms** and **Full-Stack Development**  
-🤝 Looking to collaborate on **open-source projects** and **web apps**  
-📬 Reach me at: [garvsoni.soni13071@gmail.com] | [https://www.linkedin.com/in/igarvsoni/]  
-⚡ Fun fact: I debug with console.log and I'm not ashamed.
+## Selected projects
 
----
-![visitors](https://visitor-badge.laobi.icu/badge?page_id=igarvsoni.igarvsoni)
+<a href="https://github.com/igarvsoni/InboxPilot"><img src="profile/InboxPilot.svg" width="100%" alt="InboxPilot — Draft replies in Gmail and turn meeting details into calendar events. Java   /   Spring Boot   /   React   /   OAuth 2.0" /></a>
 
+<a href="https://github.com/igarvsoni/NeuroSlice-MRI"><img src="profile/NeuroSlice-MRI.svg" width="100%" alt="NeuroSlice MRI — Compare tumour masks across three views of a synthetic brain MRI. Python   /   Flask   /   NumPy   /   PyTorch   /   MONAI" /></a>
 
-## 🛠️ Tech Stack
+<a href="https://github.com/igarvsoni/ascii-camera"><img src="profile/ascii-camera.svg" width="100%" alt="ASCII Camera — Turn live webcam video into text art while keeping frames on the device. JavaScript   /   Canvas API   /   HTML   /   CSS" /></a>
 
-![Java](https://skillicons.dev/icons?i=java,c,cpp,html,git,github,vscode)
+<a href="https://github.com/igarvsoni/ticketBooking"><img src="profile/ticketBooking.svg" width="100%" alt="Train Booking — A Java CLI for train searches, seat selection and booking history. Java   /   Gradle   /   Object-oriented design" /></a>
 
+**Try the demos** · [Compare MRI masks](https://igarvsoni.github.io/NeuroSlice-MRI/viewer.html#compare) · [Open ASCII Camera](https://igarvsoni.github.io/ascii-camera/)
 
-## 📊 GitHub Stats
-![Garv's GitHub Stats](https://github-readme-stats.vercel.app/api?username=igarvsoni&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=igarvsoni&layout=compact&theme=tokyonight)
----
+## Skills in practice
 
-## 🔥 Streak
+| Area | Tools I use |
+| --- | --- |
+| Backend | Java, Spring Boot, REST APIs, Python, Flask |
+| Web | JavaScript, React, Material UI, Vite, HTML, CSS, Canvas API |
+| Scientific computing | NumPy, SciPy, NiBabel, PyTorch, MONAI |
+| Integrations | Google Calendar API, OAuth 2.0, Chrome extensions |
+| Languages and tools | C, C++, Git, GitHub, Maven, Gradle |
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=igarvsoni&theme=tokyonight)](https://git.io/streak-stats)
-
-
-
-
-![graph](https://github-readme-activity-graph.vercel.app/graph?username=igarvsoni&theme=tokyo-night)
+I'm open to collaborating on open-source web apps. [Get in touch](mailto:garvsoni.soni13071@gmail.com) or [explore my repositories](https://github.com/igarvsoni?tab=repositories).
